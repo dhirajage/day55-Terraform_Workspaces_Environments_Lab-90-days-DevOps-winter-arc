@@ -1,0 +1,1 @@
+env_message = "Development environment - debug logging enabled"

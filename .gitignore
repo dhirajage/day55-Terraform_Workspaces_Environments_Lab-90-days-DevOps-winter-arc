@@ -1,0 +1,31 @@
+# Local .terraform directories
+**/.terraform/*
+
+# .tfstate files and workspace state directories
+*.tfstate
+*.tfstate.*
+terraform.tfstate.d/
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude sensitive or override variable files (keep dev.tfvars & test.tfvars tracked)
+*.auto.tfvars
+*.auto.tfvars.json
+secret.tfvars
+
+# Ignore override files as they are usually used to override resources locally
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# Generated local lab artifacts (optional - remove if you want sample outputs committed)
+dev.txt
+test.txt
+default.txt
